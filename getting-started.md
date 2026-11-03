@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-11-03"
 
 keywords: order, citrix, vpx, overview
 
@@ -28,7 +28,7 @@ To get started with {{site.data.keyword.vpx_full}}, gather the following informa
 * The number of public IP addresses needed
 * The VLAN where you want to assign the load balancer
 
-To get the maximum value from your Citrix Netscaler VPX, make sure that you allocate and apply your Citrix ADC licenses by using the new Citrix licensing framework. For more information, see [Citrix ADC licensing overview](https://docs.netscaler.com/en-us/citrix-adc/current-release/getting-started-with-citrix-adc.html){: external}
+To get the maximum value from your Citrix Netscaler VPX, make sure that you allocate and apply your Citrix ADC licenses by using the new Citrix licensing framework. For more information, see [Citrix ADC licensing overview](https://docs.netscaler.com/us/en/citrix-adc/current-release/getting-started-with-citrix-adc.html){: external}
 {: important}
 
 ## Ordering a {{site.data.keyword.vpx_full}}
