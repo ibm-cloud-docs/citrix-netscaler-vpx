@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-11-03"
 
 keywords:
 
@@ -77,5 +77,5 @@ Now, bind the services that you created to your virtual server.
 
 With this process, you create a load balancing pool and policy for your website.
 
-To learn more about the configuration of the {{site.data.keyword.vpx_full}} device, see the [Citrix documentation page](https://docs.netscaler.com/en-us/){: external}. For further assistance, contact the IBM Cloud Support and sales.
+To learn more about the configuration of the {{site.data.keyword.vpx_full}} device, see the [Citrix documentation page](https://docs.netscaler.com/){: external}. For further assistance, contact the IBM Cloud Support and sales.
 {: note}

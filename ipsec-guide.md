@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-11-03"
 
 keywords:
 
@@ -61,6 +61,6 @@ In this guide, you learn how to configure an IPsec VPN in the Citrix VPX device.
 
 The following extra resources can help you learn more about Citrix VPX and Virtual Router Appliance.
 
-* [CloudBridge Connector](https://docs.netscaler.com/en-us/citrix-adc/current-release/getting-started-with-citrix-adc.html){: external}
-* [Citrix VPX/ADC 12.1 Documentation](https://docs.netscaler.com/en-us/citrix-adc/current-release/getting-started-with-citrix-adc.html){: external}
+* [CloudBridge Connector](https://docs.netscaler.com/us/en/citrix-adc/current-release/getting-started-with-citrix-adc.html){: external}
+* [Citrix VPX/ADC 12.1 Documentation](https://docs.netscaler.com/us/en/citrix-adc/current-release/getting-started-with-citrix-adc.html){: external}
 * [Supplemental VRA Documentation](/docs/virtual-router-appliance?topic=virtual-router-appliance-supplemental-vra-documentation)

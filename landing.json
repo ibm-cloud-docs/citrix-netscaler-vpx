@@ -1,21 +1,21 @@
 {
   "version": 2,
   "title": "NetScaler VPX",
-  "introduction": "The Citrix Netscaler VPX is a dedicated virtual software appliance that provides load balancing on both the public and private IBM Cloud© network.",
+  "introduction": "The Citrix NetScaler VPX is a dedicated virtual software appliance that provides load balancing on both the public and private IBM Cloud network.",
   "product_page": "https://www.ibm.com/support/pages/node/963594?mhsrc=ibmsearch_a&mhq=netscaler",
   "console_page": "/catalog/infrastructure/load-balancer-group",
   "section_topics": {
     "links": [
       {
-        "title": "Getting started with Citrix Netscaler VPX",
+        "title": "Getting started with Citrix NetScaler VPX",
         "href": "/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-getting-started"
       },
       {
-        "title": "Managing your Citrix Netscaler VPX",
+        "title": "Managing your Citrix NetScaler VPX",
         "href": "/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-managing-your-citrix-netscaler-vpx"
       },
       {
-        "title": "Setting up Citrix Netscaler VPX for High Availability (HA)",
+        "title": "Setting up Citrix NetScaler VPX for High Availability (HA)",
         "href": "/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-setting-up-citrix-netscaler-vpx-for-high-availability-ha"
       }
     ]
@@ -23,7 +23,7 @@
   "section_highlights": [
     {
       "title": "Action required: Update your NetScaler license by 10 April 2026",
-      "description": "Citrix is retiring file‑based licensing and replacing it with the cloud‑based License Activation Service (LAS).",
+      "description": "Citrix is retiring file-based licensing and replacing it with the cloud-based License Activation Service (LAS).",
       "href": "https://cloud.ibm.com/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-transition-netscaler-to-las&interface=ui",
       "type": "article"
     },

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-10-26"
+lastupdated: "2026-11-03"
 
 keywords: upgrade, callhome, ha, high availability, ha pair, cli
 
@@ -91,7 +91,7 @@ To download the firmware directly to the NetScaler:
    {: pre}
 
    Example output:
-   ```
+   ```text
    ../
    build-13.1-17.42_nc_64.tgz
    build-13.1-21.50_nc_64.tgz
@@ -128,7 +128,7 @@ To download the firmware directly to the NetScaler:
    {: pre}
 
    Example output:
-   ```
+   ```text
    ../
    build-14.1-47.46_nc_64.tgz
    build-14.1-47.48_nc_64.tgz
@@ -154,7 +154,7 @@ To download the firmware directly to the NetScaler:
 
    You should see a progress indicator similar to the following:
 
-   ```
+   ```text
    % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                     Dload  Upload   Total   Spent    Left  Speed
     90 1171M   90 1065M    0     0  81.2M      0  0:00:14  0:00:13  0:00:01 81.7M
@@ -203,13 +203,13 @@ The following procedure is generic and applies to both standalone and HA upgrade
    {: pre}
 
 1. When prompted:
-   ```
+   ```text
    Do you wish to delete old signature files and kernel images? [Y/N]
    ```
    Answer `Y` and press **Enter**.
 
 1. After the installer finishes, you are prompted:
-   ```
+   ```text
    Reboot NOW? [Y/N]
    ```
    Answer `Y` and press **Enter**. Switch to the console window to monitor the reboot. The upgrade is complete when the MOTD and login prompt appear on the console.
