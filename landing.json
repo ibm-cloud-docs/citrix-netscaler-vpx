@@ -17,6 +17,10 @@
       {
         "title": "Setting up Citrix NetScaler VPX for High Availability (HA)",
         "href": "/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-setting-up-citrix-netscaler-vpx-for-high-availability-ha"
+      },
+      {
+        "title": "Deprecation of Citrix ADC firmware 13.1",
+        "href": "/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-deprecation-adc-firmware"
       }
     ]
   },
