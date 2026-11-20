@@ -8,7 +8,7 @@ toc:
     console-page: /catalog/infrastructure/load-balancer-group
     product-page: https://www.ibm.com/blog/announcement/boost-your-application-delivery-with-citrix-netscaler/?mhsrc=ibmsearch_a&mhq=citrix%20vpx
     path: citrix-netscaler-vpx
-    label: Citrix Netscaler VPX
+    label: Citrix NetScaler VPX
   entries:
   - navgroup:
       id: learn
@@ -16,6 +16,7 @@ toc:
       - migrating-netscaler-to-las.md
       - getting-started.md
       - about-citrix-netscaler-vpx.md
+      - firmware-13-1-deprecation.md
       - terminology.md
       - default-deployment.md
       - netscaler-basic-configuration.md
@@ -26,6 +27,7 @@ toc:
       - link:
           label: What is load balancing?
           href: https://www.ibm.com/think/topics/load-balancing
+      - whats-new-vpx.md
   - navgroup:
       id: howto
       topics:
