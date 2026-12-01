@@ -32,9 +32,15 @@
       "type": "article"
     },
     {
+      "title": "Action required: Renew your NetScaler VPX license",
+      "description": "Annual renewal of NetScaler VPX licenses is required to maintain license compliance and ensure uninterrupted service.",
+      "href": "https://cloud.ibm.com/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-license-renewal",
+      "type": "article"
+    },
+    {
       "title": "Citrix product matrix",
       "description": "The Product Matrix provides information for Citrix products whose lifecycle is governed by phases.",
-      "href": "https://www.citrix.com/support/product-lifecycle/product-matrix.html",
+      "href": "https://www.citrix.com/support/product-lifecycle/product-matrix",
       "type": "white-paper"
     }
   ],
