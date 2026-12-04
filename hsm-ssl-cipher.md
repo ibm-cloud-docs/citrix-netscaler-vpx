@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-26"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Create and apply a new cipher suite
+# Creating and applying a new cipher suite
 {: #create-and-apply-a-new-cipher-suite}
 
 A cipher suite is a combination of authentication, encryption, Message Authentication Code (MAC), and key exchange algorithms that are used to negotiate the security settings for SSL and TLS protocols.

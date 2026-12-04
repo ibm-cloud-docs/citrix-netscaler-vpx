@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 subcollection: citrix-netscaler-vpx
 
@@ -12,7 +12,7 @@ keywords:
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Understanding your responsibilities when using Citrix Netscaler VPX
+# Understanding your responsibilities when using Citrix NetScaler VPX
 {: #vpx-responsibilities}
 
 Learn about the management responsibilities and terms and conditions that you have when you use {{site.data.keyword.vpx_full}}. For a high-level view of the service types in {{site.data.keyword.Bluemix}} and the breakdown of responsibilities between the customer and {{site.data.keyword.IBM_notm}} for each type, see [Shared responsibilities for {{site.data.keyword.cloud_notm}} offerings](/docs/overview?topic=overview-shared-responsibilities).

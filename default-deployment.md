@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -10,7 +10,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Citrix Netscaler VPX default deployment
+# Citrix NetScaler VPX default deployment
 {: #citrix-netscaler-vpx-default-deployment}
 
 {{site.data.keyword.vpx_full}} is securely deployed by automatically assigning a private IP address as the NetScaler IP (NSIP) used for management purposes.

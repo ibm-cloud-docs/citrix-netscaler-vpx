@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating Policy Based Routing (PBR)
+# Creating Policy-Based Routing (PBR)
 {: #creating-policy-based-routing}
 
 A Policy-Based Routing (PBR) policy is needed to specify the unique traffic parameters (such as local and remote subnets) the VPN connection you use with your {{site.data.keyword.vpx_full}}.

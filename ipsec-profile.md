@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating IPsec profile VPX
+# Creating an IPsec profile for Citrix NetScaler VPX
 {: #creating-ipsec-profile}
 
 You can create an IPsec profile that includes security parameters for establishing connections with your {{site.data.keyword.vpx_full}}.

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Check and configure the DNS record
+# Checking and configuring the DNS record
 {: #check-and-configure-the-dns-record}
 
 In this step-by-step example, the DNS service from {{site.data.keyword.cis_full}} is used to manage the DNS zone and its records. In this case, you must ensure that a record is created for the FQDN being used. The record must point to the public address to be configured in the {{site.data.keyword.vpx_full}} virtual server.

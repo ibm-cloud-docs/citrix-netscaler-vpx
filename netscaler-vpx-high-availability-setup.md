@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords: ha, high availability, setup, configure, configuration
 
@@ -11,7 +11,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up Citrix Netscaler VPX for High Availability (HA)
+# Setting up Citrix NetScaler VPX for high availability
 {: #setting-up-citrix-netscaler-vpx-for-high-availability-ha}
 {: help}
 {: support}

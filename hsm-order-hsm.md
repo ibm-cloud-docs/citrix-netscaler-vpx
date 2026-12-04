@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Order the IBM Hardware Security Module (HSM)
+# Ordering the IBM Hardware Security Module (HSM)
 {: #order-the-ibm-hardware-security-module-hsm-}
 
-First, you need to order the Hardware Security Monitor (HSM) for use with your {{site.data.keyword.vpx_full}}.
+Order the dedicated IBM Hardware Security Module (HSM) through the {{site.data.keyword.cloud_notm}} catalog for use with your {{site.data.keyword.vpx_full}} appliance.
 {: shortdesc}
 
 To do so:

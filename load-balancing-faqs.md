@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords: faq, faqs, questions, options, ipv6, traffic, network, ha, ssl, vpn
 
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for Citrix Netscaler VPX
+# FAQ for Citrix NetScaler VPX
 {: #faqs-for-citrix-netscaler-vpx}
 
 These frequently asked questions help you when working with the {{site.data.keyword.vpx_full}}.

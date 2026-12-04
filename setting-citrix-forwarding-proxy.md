@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up Citrix Netscaler VPX as a forwarding proxy
+# Setting up Citrix NetScaler VPX as a forwarding proxy
 {: #setting-up-citrix-netscaler-vpx-as-a-forwarding-proxy}
 
 You can set up your {{site.data.keyword.vpx_full}} as a forwarding proxy. A forwarding proxy acts as a single point of control between clients on an internal network and the internet. A proxy allows the Network or Security Administrator the ability to create policies that restrict access to internet sites.

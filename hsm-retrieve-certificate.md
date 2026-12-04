@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Retrieve and transfer the certificate
+# Retrieving and transferring the certificate
 {: #retrieve-and-transfer-the-certificate}
 
 Retrieve the SSL certificate that you ordered earlier so that you're ready for its installation and configuration in the step-by-step [Configuring and Tuning SSL Offload with {{site.data.keyword.vpx_full}}](/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-configuring-and-tuning-ssl-offload-with-citrix-netscaler-vpx).

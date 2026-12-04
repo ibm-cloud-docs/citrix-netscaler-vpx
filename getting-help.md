@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: help, support, questions, troubleshooting
 
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support for Citrix Netscaler VPX
+# Getting help and support for Citrix NetScaler VPX
 {: #getting-help-and-support-for-citrix-netscaler-vpx}
 
 If you experience an issue or have questions when using Citrix Netscaler VPX, you can use the following resources before you open a support case.

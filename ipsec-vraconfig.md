@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords: ipsec, vpn, tunnel
 
@@ -16,7 +16,7 @@ subcollection: citrix-netscaler-vpx
 # Configuring the Virtual Router Appliance
 {: #configuring-vra}
 
-Now, that your {{site.data.keyword.vpx_full}} is configured, you need to configure the IBM Virtual Router Appliance (VRA).
+Configure the IBM Virtual Router Appliance (VRA) peer with the corresponding security and IPsec settings to establish the site-to-site VPN connection with {{site.data.keyword.vpx_full}}.
 {: shortdesc}
 
 To do so, use the following syntax:

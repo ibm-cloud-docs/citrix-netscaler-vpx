@@ -13,14 +13,22 @@ toc:
   - navgroup:
       id: learn
       topics:
-      - license-renewal.md
-      - migrating-netscaler-to-las.md
-      - getting-started.md
-      - about-citrix-netscaler-vpx.md
-      - firmware-13-1-deprecation.md
-      - terminology.md
-      - default-deployment.md
-      - netscaler-basic-configuration.md
+      - topic: license-renewal.md
+        navtitle: Renewing your NetScaler VPX license
+      - topic: migrating-netscaler-to-las.md
+        navtitle: Updating your NetScaler license
+      - topic: getting-started.md
+        navtitle: Getting started
+      - topic: about-citrix-netscaler-vpx.md
+        navtitle: About Citrix NetScaler VPX
+      - topic: firmware-13-1-deprecation.md
+        navtitle: Firmware 13.1 deprecation
+      - topic: terminology.md
+        navtitle: Terminology
+      - topic: default-deployment.md
+        navtitle: Default deployment
+      - topic: netscaler-basic-configuration.md
+        navtitle: Basic load balancing configuration
       - include: ../loadbalancer-service/explore-load-balancers.md
       - link:
           label: Citrix VPX Product Lifecycle
@@ -28,69 +36,111 @@ toc:
       - link:
           label: What is load balancing?
           href: https://www.ibm.com/think/topics/load-balancing
-      - whats-new-vpx.md
+      - topic: whats-new-vpx.md
+        navtitle: Release notes
   - navgroup:
       id: howto
       topics:
-      - accessing-and-managing-your-netscaler.md
-      - upgrade-netscaler.md
-      - netscaler-vpx-high-availability-setup.md
-      - setting-citrix-forwarding-proxy.md
+      - topic: accessing-and-managing-your-netscaler.md
+        navtitle: Accessing and managing NetScaler
+      - topic: upgrade-netscaler.md
+        navtitle: Upgrading NetScaler VPX
+      - topic: netscaler-vpx-high-availability-setup.md
+        navtitle: Configuring high availability
+      - topic: setting-citrix-forwarding-proxy.md
+        navtitle: Setting up a forwarding proxy
       - topicgroup:
-          label: Configuring forward-proxy traffic redirection using the Citrix Netscaler VPX appliance
+          label: Configuring forward-proxy traffic redirection using the Citrix NetScaler VPX appliance
           topics:
-          - fp-guide.md
-          - order-vpx.md
-          - request-subnet.md
-          - fp-cache.md
-          - fp-dns.md
-          - fp-cache-http.md
-          - fp-cache-ssl.md
-          - fp-nat.md
-          - fp-proxy-settings.md
+          - topic: fp-guide.md
+            navtitle: Overview
+          - topic: order-vpx.md
+            navtitle: Ordering the VPX appliance
+          - topic: request-subnet.md
+            navtitle: Requesting a private subnet
+          - topic: fp-cache.md
+            navtitle: Enabling cache redirection
+          - topic: fp-dns.md
+            navtitle: Configuring the DNS virtual server
+          - topic: fp-cache-http.md
+            navtitle: Configuring cache redirection for HTTP(S)
+          - topic: fp-cache-ssl.md
+            navtitle: Configuring cache redirection for SSL
+          - topic: fp-nat.md
+            navtitle: Configuring source NAT
+          - topic: fp-proxy-settings.md
+            navtitle: Updating browser proxy settings
       - topicgroup:
-          label: Deploying and configuring the IBM Hardware Security Module (HSM) with Citrix Netscaler VPX
+          label: Deploying and configuring the IBM Hardware Security Module (HSM) with Citrix NetScaler VPX
           topics:
-          - hsm-guide.md
-          - hsm-order-hsm.md
-          - hsm-order-vpx.md
-          - hsm-initialize-hsm.md
-          - hsm-fips.md
-          - hsm-create-partition.md
-          - hsm-install-hsm.md
-          - hsm-establish-ntl.md
-          - hsm-csr.md
-          - hsm-order-certificate.md
-          - hsm-retrieve-certificate.md
+          - topic: hsm-guide.md
+            navtitle: Overview
+          - topic: hsm-order-hsm.md
+            navtitle: Ordering the HSM
+          - topic: hsm-order-vpx.md
+            navtitle: Ordering Citrix NetScaler VPX
+          - topic: hsm-initialize-hsm.md
+            navtitle: Initializing the HSM
+          - topic: hsm-fips.md
+            navtitle: Enabling FIPS 140-2
+          - topic: hsm-create-partition.md
+            navtitle: Creating a partition
+          - topic: hsm-install-hsm.md
+            navtitle: Installing HSM client software
+          - topic: hsm-establish-ntl.md
+            navtitle: Establishing a Network Trust Link
+          - topic: hsm-csr.md
+            navtitle: Creating keys and generating a CSR
+          - topic: hsm-order-certificate.md
+            navtitle: Ordering an SSL certificate
+          - topic: hsm-retrieve-certificate.md
+            navtitle: Retrieving and transferring the certificate
       - topicgroup:
-          label: Configuring IPsec Site-to-site VPN in Citrix Netscaler VPX with IBM Virtual Router Appliance
+          label: Configuring IPsec site-to-site VPN in Citrix NetScaler VPX with IBM Virtual Router Appliance
           topics:
-          - ipsec-guide.md
-          - ipsec-enable-features.md
-          - ipsec-profile.md
-          - ipsec-tunnel.md
-          - ipsec-pbr.md
-          - ipsec-vraconfig.md
-          - ipsec-verification.md
+          - topic: ipsec-guide.md
+            navtitle: Overview
+          - topic: ipsec-enable-features.md
+            navtitle: Enabling VPX features
+          - topic: ipsec-profile.md
+            navtitle: Creating an IPsec profile
+          - topic: ipsec-tunnel.md
+            navtitle: Creating an IP tunnel
+          - topic: ipsec-pbr.md
+            navtitle: Creating Policy-Based Routing
+          - topic: ipsec-vraconfig.md
+            navtitle: Configuring the Virtual Router Appliance
+          - topic: ipsec-verification.md
+            navtitle: Verifying the VPN tunnel connection
       - topicgroup:
-          label: Configuring and Tuning SSL Offload with Citrix Netscaler VPX
+          label: Configuring and tuning SSL offload with Citrix NetScaler VPX
           topics:
-          - hsm-ssl-guide.md
-          - hsm-ssl-install.md
-          - hsm-ssl-dns.md
-          - hsm-ssl-server.md
-          - hsm-ssl-cipher.md
+          - topic: hsm-ssl-guide.md
+            navtitle: Overview
+          - topic: hsm-ssl-install.md
+            navtitle: Installing an SSL certificate
+          - topic: hsm-ssl-dns.md
+            navtitle: Checking and configuring DNS records
+          - topic: hsm-ssl-server.md
+            navtitle: Adding and configuring an SSL virtual server
+          - topic: hsm-ssl-cipher.md
+            navtitle: Creating and applying cipher suites
   - navgroup:
       id: reference
       topics:
-      - global-load-balancing-netscaler-vpx.md
-      - vpx-responsibilities.md
-      - other-resources.md
+      - topic: global-load-balancing-netscaler-vpx.md
+        navtitle: Global load balancing
+      - topic: vpx-responsibilities.md
+        navtitle: Your responsibilities
+      - topic: other-resources.md
+        navtitle: Additional resources
       - link:
           label: Citrix Website
           href: https://www.netscaler.com
   - navgroup:
       id: help
       topics:
-      - load-balancing-faqs.md
-      - getting-help.md
+      - topic: load-balancing-faqs.md
+        navtitle: FAQ
+      - topic: getting-help.md
+        navtitle: Getting help and support

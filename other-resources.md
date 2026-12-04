@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-04-03"
+  years: 2017, 2026
+lastupdated: "2026-12-04"
 
 keywords: resources, blog, brief
 
@@ -11,7 +11,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Other resources for IBM Citrix Netscaler VPX
+# Other resources for Citrix NetScaler VPX
 {: #other-resources-for-ibm-citrix-netscaler-vpx}
 
 IBM and some of our partners and customers created these additional {{site.data.keyword.vpx_full}} resources.
