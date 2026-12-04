@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configure cache redirection for HTTP(S) traffic
+# Configuring cache redirection for HTTP(S) traffic
 {: #configure-cache-redirection-for-http-traffic}
 
 You can configure cache redirection for HTTP or HTTPS traffic with your {{site.data.keyword.vpx_full}}.

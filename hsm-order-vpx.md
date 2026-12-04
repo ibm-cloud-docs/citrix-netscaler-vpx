@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Order a Citrix Netscaler VPX
+# Ordering a Citrix NetScaler VPX
 {: #order-a-citrix-netscaler-vpx}
 
 If you haven't already, order your {{site.data.keyword.vpx_full}}. For instructions on ordering, see [Getting started with {{site.data.keyword.vpx_full}} Software Appliance](/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-getting-started#getting-started), and make sure to select 12.1 in step 5.

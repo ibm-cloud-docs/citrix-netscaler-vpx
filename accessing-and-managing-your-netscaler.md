@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -10,7 +10,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing your Citrix Netscaler VPX
+# Managing your Citrix NetScaler VPX
 {: #managing-your-citrix-netscaler-vpx}
 
 {{site.data.keyword.vpx_full}} devices are powerful tools with an array of features that help to enhance and refine your {{site.data.keyword.cloud}} solution in a multitude of ways. You can find the device's information in the {{site.data.keyword.cloud_notm}} catalog, as well as connect to the device and configure its features.

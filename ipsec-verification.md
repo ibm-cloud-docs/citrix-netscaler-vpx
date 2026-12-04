@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords: ipsec, vpn, tunnel
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Verifying VPN tunnel connection
+# Verifying the VPN tunnel connection
 {: #verifying-vpn-tunnel-connection}
 
 There are procedures and commands that help you verify the operational status of the VPN connection with your {{site.data.keyword.vpx_full}}.

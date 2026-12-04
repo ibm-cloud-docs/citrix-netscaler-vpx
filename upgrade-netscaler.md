@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-04"
 
 keywords: upgrade, callhome, ha, high availability, ha pair, cli
 
@@ -11,7 +11,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Upgrading your Citrix Netscaler VPX
+# Upgrading your Citrix NetScaler VPX
 {: #upgrading-your-citrix-netscaler-vpx}
 {: help}
 {: support}

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Order the Citrix Netscaler VPX appliance
+# Ordering the Citrix NetScaler VPX appliance
 {: #order-the-citrix-netscaler-vpx-appliance}
 
-To order the {{site.data.keyword.vpx_full}} appliance, follow these steps:
+Order a {{site.data.keyword.vpx_full}} virtual software appliance through the {{site.data.keyword.cloud_notm}} catalog to deploy dedicated load balancing and traffic management in your infrastructure.
 {: shortdesc}
+
+To order the {{site.data.keyword.vpx_full}} appliance, follow these steps:
 
 1. From your browser, open the [IBM Cloud catalog](/login){: external} and log in to your account.
 2. Select the Menu icon ![Menu icon](../icons/icon_hamburger.svg) from the upper left, then click **Classic Infrastructure**.

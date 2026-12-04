@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-01-22"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Install the IBM Hardware Security Module (HSM) client software
+# Installing the IBM Hardware Security Module (HSM) client software
 {: #install-the-ibm-hardware-security-module-hsm-client-software}
 
 In this step, you install {{site.data.keyword.vpx_full}} with the software and utilities that are required to interact with the Hardware Security Monitor (HSM).

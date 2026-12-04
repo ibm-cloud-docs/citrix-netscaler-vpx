@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring forward-proxy traffic redirection by using the Citrix Netscaler VPX
+# Configuring forward-proxy traffic redirection by using Citrix NetScaler VPX
 {: #configuring-forward-proxy-traffic-redirection-using-the-citrix-netscaler-vpx-appliance}
 
 You can configure a forward proxy setup by using the {{site.data.keyword.vpx_full}} appliance. This configuration was tested on a {{site.data.keyword.vpx_full}} appliance with software version 11.1 (platinum feature edition) and 10 Mbps performance.

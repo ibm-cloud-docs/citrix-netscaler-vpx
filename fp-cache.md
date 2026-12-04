@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 keywords: cache, enable, redirect, capabilities
 
 subcollection: citrix-netscaler-vpx
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enable cache redirection and load balancing capabilities
+# Enabling cache redirection and load balancing capabilities
 {: #enable-cache-redirection-and-load-balancing-capabilities}
 
 You can enable cache redirection and load balancing for the {{site.data.keyword.vpx_full}} appliance.

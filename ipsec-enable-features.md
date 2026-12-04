@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -13,7 +13,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling the features in Citrix Netscaler VPX
+# Enabling features in Citrix NetScaler VPX
 {: #enable-required-features-in-vpx}
 
 You can enable the features in {{site.data.keyword.vpx_full}} to create the IPsec VPN.

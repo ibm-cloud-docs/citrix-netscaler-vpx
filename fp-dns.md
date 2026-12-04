@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-04"
 
 keywords:
 
@@ -12,7 +12,7 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configure the DNS virtual server
+# Configuring the DNS virtual server
 {: #configure-the-dns-virtual-server}
 
 To further define forward proxy traffic redirection by using the {{site.data.keyword.vpx_full}}, configure a DNS virtual server:
