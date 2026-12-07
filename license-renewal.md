@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-01"
+lastupdated: "2026-12-04"
 
 keywords: renewal, license, citrix, vpx, las
 
@@ -38,7 +38,7 @@ Customers are encouraged to begin the renewal process early to avoid delays and 
 ## Milestone 1: Upgrade to the minimum supported software version
 {: #license-renewal-upgrade}
 
-**Performed by Customer | Start: 7 December 2026**
+Performed by Customer | Start: 7 December 2026
 
 Your VPX must run one of the following software versions or later:
 
@@ -59,7 +59,7 @@ Your administrator must:
 ## Milestone 2: Install and activate the new VPX license activation file (blob)
 {: #license-renewal-install-activation-file}
 
-**Performed by Customer and IBM Support | Start anytime after completing Milestone 1 and receiving a "VPX Annual License Renewal" support case for each VPX instance**
+Performed by Customer and IBM Support | Start anytime after completing Milestone 1 and receiving a "VPX Annual License Renewal" support case for each VPX instance
 
 The renewal process must be completed before the license expiration date to avoid any service disruption.
 
