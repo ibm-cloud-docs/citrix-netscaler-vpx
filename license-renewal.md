@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-10"
 
 keywords: renewal, license, citrix, vpx, las
 
@@ -69,6 +69,7 @@ Starting 7 December 2026, IBM will create separate support cases for each VPX in
 To renew NetScaler licensing:
 
 1. Log in to the NetScaler ADC GUI.
+1. Click **Renew now** to start the renewal license process.
 1. Browse to **System > Licenses > ADC License**, then click **LAS Offline Activation**.
 
    This action generates an activation request file, which contains unique identity information for the NetScaler instance.
@@ -101,9 +102,9 @@ To renew NetScaler licensing:
    1. Click **Yes** to confirm the activation.
    1. If prompted, click **Reboot** for the license to take effect.
 
-   A reboot is required only in the following scenarios:
+      A reboot is required only in the following scenarios:
 
-   * You are currently using a **Standard license**.
-   * You are changing the **license type** or **licensed bandwidth**.
+      * You are currently using a **Standard license**.
+      * You are changing the **license type** or **licensed bandwidth**.
 
 This concludes the annual license renewal. To verify license activation, go to **System > Licenses**.
