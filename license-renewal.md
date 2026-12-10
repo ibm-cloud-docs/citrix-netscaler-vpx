@@ -66,6 +66,15 @@ The renewal process must be completed before the license expiration date to avoi
 Starting 7 December 2026, IBM will create separate support cases for each VPX instance that you own. To complete the annual license renewal process, you must communicate with IBM Support through these cases to submit your NetScaler activation request files and receive the corresponding license activation files. IBM Support is also available to assist with the software upgrade process, if needed.
 {: important}
 
+To monitor your license activation file and avoid a service interruption, log in to the NetScaler ADC GUI and go to **System > Licenses > ADC License**. The **License Activation Service (LAS) offline activation** section shows the following information:
+
+* **Status:** The current state of the license activation.
+* **Last Renewal/Activation:** The date that the current activation file was applied.
+* **Upcoming Renewal:** The date by which you must renew the license.
+* **License Entitlement Expiry:** The number of days remaining on your license entitlement.
+
+Before the **Upcoming Renewal** date, click **Renew now** to begin the renewal, and then complete the following steps.
+
 To renew NetScaler licensing:
 
 1. Log in to the NetScaler ADC GUI.
