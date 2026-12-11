@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: nsip, snip, vip
 
@@ -11,11 +11,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Citrix NetScaler VPX terminology
+# Understanding Citrix NetScaler VPX terminology on IBM Cloud
 {: #citrix-netscaler-vpx-terminology}
 
-The {{site.data.keyword.vpx_full}} platform uses both product-specific terminology and basic load balancer terminology and concepts, many of which are defined here.
+Learn the key terms and concepts that are used in {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}, including load balancer terminology and product-specific definitions.
 {: shortdesc}
+
+The {{site.data.keyword.vpx_full}} platform uses both product-specific terminology and basic load balancer terminology and concepts, many of which are defined here.
 
 ## NetScaler IP (NSIP)
 {: #netscaler-ip-nsip-}

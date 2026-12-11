@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating and applying a new cipher suite
+# Configuring cipher suites for SSL and TLS on Citrix NetScaler VPX
 {: #create-and-apply-a-new-cipher-suite}
 
-A cipher suite is a combination of authentication, encryption, Message Authentication Code (MAC), and key exchange algorithms that are used to negotiate the security settings for SSL and TLS protocols.
+Learn how to create and apply a new cipher suite to enhance the SSL and TLS security settings, including authentication, on {{site.data.keyword.vpx_full}}.
 {: shortdesc}
+
+A cipher suite is a combination of authentication, encryption, Message Authentication Code (MAC), and key exchange algorithms that are used to negotiate the security settings for SSL and TLS protocols.
 
 To guarantee proper authentication, you must ensure your {{site.data.keyword.vpx_full}} uses the best combination of ciphers.
 

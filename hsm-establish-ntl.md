@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,15 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Establishing a Network Trust Link (NTL)
+# Establishing a secure network trust link for IBM Cloud HSM
 {: #establish-a-network-trust-link-ntl-}
 
-A Network Trust Link (NTL) is a secure channel for the Hardware Security Module (HSM) and the client to communicate. NTLs use certificates in both directions to authenticate and encrypt data that is transmitted between HSM server partitions and clients.
+Learn how to establish a network trust link (NTL) for secure communication between the hardware security module (HSM) and clients on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
+
+A Network Trust Link (NTL) is a secure channel for the Hardware Security Module (HSM) and the client to communicate.
+
+NTLs use certificates in both directions to authenticate and encrypt data that is transmitted between HSM server partitions and clients.
 
 Be advised that the trust link requires TCP port 1792 to be accessible in both the NTLS and NTLA (bidirectional) protocols. This arrangement guarantees all processes and utilities work correctly.
 

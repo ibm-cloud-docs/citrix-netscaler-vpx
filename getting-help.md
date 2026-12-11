@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: help, support, questions, troubleshooting
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Getting help and support for Citrix NetScaler VPX
+# Getting help and support for Citrix NetScaler VPX on IBM Cloud
 {: #getting-help-and-support-for-citrix-netscaler-vpx}
 
-If you experience an issue or have questions when using Citrix Netscaler VPX, you can use the following resources before you open a support case.
+Resolve {{site.data.keyword.vpx_full}} issues with {{site.data.keyword.cloud_notm}} resources, including troubleshooting tools and support case creation.
 {: shortdesc}
+
+If you experience an issue or have questions when using Citrix Netscaler VPX, you can use the following resources before you open a support case.
 
 * Troubleshoot with {{site.data.keyword.paver_full}}{: external}. {{site.data.keyword.paver}} is an embedded AI operator that understands your account context, creates a resolution plan, and executes changes on your behalf, while always requiring your approval before touching your live environment.
 

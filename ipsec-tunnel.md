@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-10"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -13,10 +13,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating an IP tunnel
+# Creating an IP tunnel for Citrix NetScaler VPX on IBM Cloud
 {: #creating-ip-tunnel}
 
-You need to create an IP tunnel object to specify not only the local and remote IP addresses, but also the protocol parameters for the VPN connection to use with your {{site.data.keyword.vpx_full}}.
+Create an IP tunnel object to specify local and remote IP addresses and protocol parameters for the VPN connection with {{site.data.keyword.vpx_full}}.
 {: shortdesc}
 
 To do so:

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up Citrix NetScaler VPX as a forwarding proxy
+# Setting up Citrix NetScaler VPX as a forwarding proxy on IBM Cloud
 {: #setting-up-citrix-netscaler-vpx-as-a-forwarding-proxy}
 
-You can set up your {{site.data.keyword.vpx_full}} as a forwarding proxy. A forwarding proxy acts as a single point of control between clients on an internal network and the internet. A proxy allows the Network or Security Administrator the ability to create policies that restrict access to internet sites.
+Learn how to set up {{site.data.keyword.vpx_full}} as a forwarding proxy on {{site.data.keyword.cloud_notm}} to control client internet access and enforce policies.
 {: shortdesc}
+
+A forwarding proxy acts as a single point of control between clients on an internal network and the internet. A proxy allows the Network or Security Administrator the ability to create policies that restrict access to internet sites.
 
 When a client on the internal network initiates a request, the IP address of the proxy is used to initiate the request to the remote server on the internet. The remote server in turn responds to the proxy, which returns the response to the client.
 

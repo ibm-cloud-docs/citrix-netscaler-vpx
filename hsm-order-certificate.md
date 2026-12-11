@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -13,11 +13,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Ordering an SSL certificate
+# Ordering an SSL certificate for Citrix NetScaler VPX on IBM Cloud
 {: #order-an-ssl-certificate}
 
-Secure Sockets Layer (SSL) is a technology that encrypts traffic between the client application and the server application. SSL is accomplished by using a public and private key system that uses an SSL certificate.
+Learn how to order an SSL certificate for {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}} to encrypt traffic between client and server applications.
 {: shortdesc}
+
+Secure Sockets Layer (SSL) is a technology that encrypts traffic between the client application and the server application. SSL is accomplished by using a public and private key system that uses an SSL certificate.
 
 SSL certificates contain the server’s public key and the dates for which the certificate is valid. Additionally, they also contain a valid hostname and the issuing certificate authority’s signature.
 

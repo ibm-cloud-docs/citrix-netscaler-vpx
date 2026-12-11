@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: faq, faqs, questions, options, ipv6, traffic, network, ha, ssl, vpn
 
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# FAQ for Citrix NetScaler VPX
+# FAQ for Citrix NetScaler VPX load balancing and configuration
 {: #faqs-for-citrix-netscaler-vpx}
 
-These frequently asked questions help you when working with the {{site.data.keyword.vpx_full}}.
+Get answers to frequently asked questions about {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}, including load balancing, configuration, and high availability.
 {: shortdesc}
 
 ## What is {{site.data.keyword.vpx_full}}?

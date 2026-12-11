@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: updates, additions, version
 
@@ -14,10 +14,10 @@ content-type: release-note
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Release notes for Citrix NetScaler VPX
+# Release notes for Citrix NetScaler VPX on IBM Cloud
 {: #citrix-netscaler-vpx-release-notes}
 
-You can see the latest updates and function enhancements for your {{site.data.keyword.vpx_full}} and IBM Cloud here.
+Stay up to date with the latest {{site.data.keyword.vpx_full}} updates and enhancements on {{site.data.keyword.cloud_notm}}. Review release notes for new features and improvements.
 {: shortdesc}
 
 ## 20 November 2026

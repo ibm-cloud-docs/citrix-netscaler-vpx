@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring cache redirection for HTTP(S) traffic
+# Configuring HTTP and HTTPS cache redirection on Citrix NetScaler VPX
 {: #configure-cache-redirection-for-http-traffic}
 
-You can configure cache redirection for HTTP or HTTPS traffic with your {{site.data.keyword.vpx_full}}.
+Learn how to configure cache redirection for HTTP and HTTPS traffic by using {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 To configure cache redirection, follow these steps:

@@ -11,10 +11,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Action required: Renew your NetScaler VPX license
+# Action required: Renew your NetScaler VPX license on IBM Cloud
 {: #license-renewal}
 
-Annual renewal of NetScaler VPX licenses is now required to maintain license compliance and ensure uninterrupted service. Customers can begin renewing their licenses starting **7 December 2026**.
+Annual renewal of NetScaler VPX licenses is required to maintain compliance and ensure uninterrupted service on {{site.data.keyword.cloud_notm}}. Renewals begin 7 December 2026.
 {: shortdesc}
 
 To check your current license status and expiration information:
