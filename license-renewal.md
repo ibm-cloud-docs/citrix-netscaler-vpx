@@ -100,7 +100,7 @@ To renew NetScaler licensing:
    1. Confirm that the activation completes successfully.
 1. Verify successful renewal:
    1. Connect to the NetScaler CLI.
-   1. Execute `show ns laslicense`:
+   1. Run `show ns laslicense`:
 
       ```sh
       show ns laslicense
