@@ -16,7 +16,7 @@ toc:
       - topic: license-renewal.md
         navtitle: Renewing your NetScaler VPX license
       - topic: migrating-netscaler-to-las.md
-        navtitle: Updating your NetScaler license
+        navtitle: Updating your license to LAS
       - topic: getting-started.md
         navtitle: Getting started
       - topic: about-citrix-netscaler-vpx.md
@@ -42,7 +42,7 @@ toc:
       id: howto
       topics:
       - topic: accessing-and-managing-your-netscaler.md
-        navtitle: Accessing and managing NetScaler
+        navtitle: Managing NetScaler VPX
       - topic: upgrade-netscaler.md
         navtitle: Upgrading NetScaler VPX
       - topic: netscaler-vpx-high-availability-setup.md
@@ -82,7 +82,7 @@ toc:
           - topic: hsm-initialize-hsm.md
             navtitle: Initializing the HSM
           - topic: hsm-fips.md
-            navtitle: Enabling FIPS 140-2
+            navtitle: Enabling FIPS 140-2 compliance
           - topic: hsm-create-partition.md
             navtitle: Creating a partition
           - topic: hsm-install-hsm.md
@@ -90,11 +90,11 @@ toc:
           - topic: hsm-establish-ntl.md
             navtitle: Establishing a Network Trust Link
           - topic: hsm-csr.md
-            navtitle: Creating keys and generating a CSR
+            navtitle: Creating key pairs and generating CSRs
           - topic: hsm-order-certificate.md
             navtitle: Ordering an SSL certificate
           - topic: hsm-retrieve-certificate.md
-            navtitle: Retrieving and transferring the certificate
+            navtitle: Retrieving your SSL certificate
       - topicgroup:
           label: Configuring IPsec site-to-site VPN in Citrix NetScaler VPX with IBM Virtual Router Appliance
           topics:
@@ -120,7 +120,7 @@ toc:
           - topic: hsm-ssl-install.md
             navtitle: Installing an SSL certificate
           - topic: hsm-ssl-dns.md
-            navtitle: Checking and configuring DNS records
+            navtitle: Configuring DNS records
           - topic: hsm-ssl-server.md
             navtitle: Adding and configuring an SSL virtual server
           - topic: hsm-ssl-cipher.md
