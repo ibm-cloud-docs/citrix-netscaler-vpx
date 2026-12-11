@@ -69,48 +69,55 @@ Monitor and manage your license activation file to ensure continuous operation. 
 
 To renew NetScaler licensing:
 
-1. Log in to the NetScaler ADC GUI.
-1. Browse to **System > Licenses > ADC License**.
+1. Initiate the renewal:
+   1. Log in to the NetScaler VPX management GUI.
+   1. Navigate to **System > Licenses > LAS Offline Activation**.
+   1. Review the current license status and renewal date.
+   1. Click **Renew Now**. The appliance launches the LAS Offline renewal workflow.
+1. Generate the offline activation request:
+   1. Follow the prompts to generate a new offline activation request.
+   1. Click **Generate**.
+   1. Download the activation request file to your workstation.
+   1. Save the file securely. The generated request is valid for 7 days.
+1. Process the renewal through IBM:
+   1. Transfer the activation request package to the IBM licensing team using the established process.
+   1. The IBM licensing team logs in to Citrix Cloud.
+   1. Navigate to **Licensing > NetScaler licenses > NetScaler (ADC, SVM)**.
+   1. Locate the existing NetScaler instance and select **Renew Activation**.
+   1. Select **Enter Manually**.
+   1. Extract the required values from `ns_offline_activation_request.json`:
+      * `lsid`: NetScaler identifier
+      * `pubkey`: NetScaler key
+      * `platform`: License type
+   1. Enter the values and generate the renewed LAS activation file.
+   1. Download the activation file and provide it to the customer.
+1. Apply the renewed activation file:
+   1. Return to the NetScaler VPX management GUI.
+   1. Navigate to **System > Licenses > LAS Offline Activation**.
+   1. Select the option to upload the activation file.
+   1. Browse to the renewed LAS activation file provided by IBM.
+   1. Upload and apply the file.
+   1. Confirm that the activation completes successfully.
+1. Verify successful renewal:
+   1. Connect to the NetScaler CLI.
+   1. Execute `show ns laslicense`:
 
-   If the **License Activation Service (LAS) offline activation** section is displayed, it shows the following information:
+      ```sh
+      show ns laslicense
+      ```
+      {: pre}
 
-   * **Status:** The current state of the license activation.
-   * **Last Renewal/Activation:** The date that the current activation file was applied.
-   * **Upcoming Renewal:** The date by which you must renew the license.
-   * **License Entitlement Expiry:** The number of days remaining on your license entitlement.
+   1. Confirm the following:
+      * **Status:** `ACTIVE`
+      * **Renewalnextdate:** Updated renewal date
+      * **DaysToExpiration:** Updated remaining validity period
+      * **Licensed capacity:** Expected capacity remains available.
+   1. Record the new renewal date and retain the activation information for future reference.
 
-1. Before the **Upcoming Renewal** date, click **Renew now** or **LAS Offline Activation**, whichever is displayed on the **ADC License** tab. Both open the screen where you generate an activation request file, which contains unique identity information for the NetScaler instance.
-1. In the **Generate NetScaler offline activation request file** section, click **Generate**.
-1. After the file is generated, click **Download** to save it to your local system.
+### Important notes
+{: #license-renewal-important-notes}
 
-   The activation request file expires after 7 days.
-   {: important}
-
-1. To request a license activation file for your NetScaler, open the IBM-provided support case titled "VPX Annual License Renewal" and provide the following information:
-
-   * **Subject:** VPX Annual License Renewal
-   * VPX instance details, such as your NetScaler IP, version, hostname, and serial if available.
-   * Attach the LAS activation request file that you generated.
-
-   Do not open a new support case. Use the case provided by IBM Support only. To view support cases, log in to the [IBM Support site](/unifiedsupport/cases){: external} and click **Cases > View your cases**.
-   {: remember}
-
-   IBM Support registers the NetScaler with Citrix, obtains a license activation file, and attaches the activation file to your support case.
-
-   The activation file expires after 1 year.
-   {: note}
-
-1. Upload the LAS activation file:
-
-   1. Return to the NetScaler ADC GUI (**System > Licenses > ADC License**, then click **Renew now** or **LAS Offline Activation**).
-   1. In the **Upload NetScaler activation file** section, click **Upload File**.
-   1. Select the activation file that you received from IBM Support.
-   1. Click **Yes** to confirm the activation.
-   1. If prompted, click **Reboot** for the license to take effect.
-
-      A reboot is not required in the following scenarios:
-
-      * You have the same perpetual license file (file-based licensing) or Fixed-term Bandwidth license file (file-based licensing) and are switching to the same Fixed-term Bandwidth license entitlement by using LAS.
-      * You are an existing LAS user and are performing these steps after renewing your license contract.
-
-This concludes the annual license renewal. To verify license activation, go to **System > Licenses**.
+* The offline activation request expires after 7 days.
+* The renewed activation file must correspond to the NetScaler instance that generated the request.
+* Complete the renewal before the current activation expires.
+* IBM's reported activation-validity discrepancy remains under review, so verify the actual next renewal date on the appliance.
