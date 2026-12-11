@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-04"
 
 keywords: renewal, license, citrix, vpx, las
 
@@ -11,10 +11,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Action required: Renew your NetScaler VPX license on IBM Cloud
+# Action required: Renew your NetScaler VPX license
 {: #license-renewal}
 
-Annual renewal of NetScaler VPX licenses is required to maintain compliance and ensure uninterrupted service on {{site.data.keyword.cloud_notm}}. Renewals begin 7 December 2026.
+Annual renewal of NetScaler VPX licenses is now required to maintain license compliance and ensure uninterrupted service. Customers can begin renewing their licenses starting **7 December 2026**.
 {: shortdesc}
 
 To check your current license status and expiration information:
@@ -26,10 +26,11 @@ To avoid license expiration and potential service impacts, all customers should 
 
 As you plan for license renewal, consider the following service impacts:
 
+* Only Standard licenses and licenses that require a change in license type or bandwidth require a reboot.
 * License renewals require coordination between your appliance administrator and IBM Support.
 * The renewal process requires generation and submission of a new License Activation Service (LAS) activation request file.
 * The issued LAS activation file is valid for **one year** and must be renewed annually.
-* While most renewals do not require a reboot when entitlement remains unchanged, customers should schedule a maintenance window in case operational changes are required. For the scenarios in which a reboot is not required, see [Milestone 2](#license-renewal-install-activation-file).
+* While most renewals do not require a reboot when entitlement remains unchanged, customers should schedule a maintenance window in case operational changes are required.
 
 Customers are encouraged to begin the renewal process early to avoid delays and ensure uninterrupted license validation.
 {: note}
@@ -65,39 +66,49 @@ The renewal process must be completed before the license expiration date to avoi
 Starting 7 December 2026, IBM will create separate support cases for each VPX instance that you own. To complete the annual license renewal process, you must communicate with IBM Support through these cases to submit your NetScaler activation request files and receive the corresponding license activation files. IBM Support is also available to assist with the software upgrade process, if needed.
 {: important}
 
-Monitor and manage your license activation file to ensure continuous operation. To avoid a service interruption, check your license status regularly, and renew before the **Upcoming Renewal** date.
-
 To renew NetScaler licensing:
 
 1. Initiate the renewal:
+
    1. Log in to the NetScaler VPX management GUI.
-   1. Navigate to **System > Licenses > LAS Offline Activation**.
-   1. Review the current license status and renewal date.
-   1. Click **Renew Now**. The appliance launches the LAS Offline renewal workflow.
-1. Generate the offline activation request:
-   1. Follow the prompts to generate a new offline activation request.
-   1. Click **Generate**.
-   1. Download the activation request file to your workstation.
-   1. Save the file securely. The generated request is valid for 7 days.
-1. Process the renewal through IBM:
-   1. Transfer the activation request package to the IBM licensing team using the established process.
-   1. The IBM licensing team logs in to Citrix Cloud.
-   1. Navigate to **Licensing > NetScaler licenses > NetScaler (ADC, SVM)**.
-   1. Locate the existing NetScaler instance and select **Renew Activation**.
-   1. Select **Enter Manually**.
-   1. Extract the required values from `ns_offline_activation_request.json`:
-      * `lsid`: NetScaler identifier
-      * `pubkey`: NetScaler key
-      * `platform`: License type
-   1. Enter the values and generate the renewed LAS activation file.
-   1. Download the activation file and provide it to the customer.
-1. Apply the renewed activation file:
-   1. Return to the NetScaler VPX management GUI.
-   1. Navigate to **System > Licenses > LAS Offline Activation**.
-   1. Select the option to upload the activation file.
-   1. Browse to the renewed LAS activation file provided by IBM.
-   1. Upload and apply the file.
-   1. Confirm that the activation completes successfully.
+   1. Navigate to **System > Licenses > **LAS Offline Activation**.
+   1. Revie the current license status and renewal date.
+   1. Click **Renew now**.
+
+      The appliance launches the LAS Offline renewal workflow.
+
+1. In the **Generate NetScaler offline activation request file** section, click **Generate**.
+1. After the file is generated, click **Download** to save it to your local system.
+
+   The activation request file expires after 7 days.
+   {: important}
+
+1. To request a license activation file for your NetScaler, open the IBM-provided support case titled "VPX Annual License Renewal" and provide the following information:
+
+   * **Subject:** VPX Annual License Renewal
+   * VPX instance details, such as your NetScaler IP, version, hostname, and serial if available.
+   * Attach the LAS activation request file that you generated.
+
+   Do not open a new support case. Use the case provided by IBM Support only. To view support cases, log in to the [IBM Support site](/unifiedsupport/cases){: external} and click **Cases > View your cases**.
+   {: remember}
+
+   IBM Support registers the NetScaler with Citrix, obtains a license activation file, and attaches the activation file to your support case.
+
+   The activation file expires after 1 year.
+   {: note}
+
+1. Upload the LAS activation file:
+
+   1. Return to the NetScaler ADC GUI (**System > Licenses > ADC License**, then click **LAS Offline Activation**).
+   1. In the **Upload NetScaler activation file** section, click **Upload File**.
+   1. Select the activation file that you received from IBM Support.
+   1. Click **Yes** to confirm the activation.
+   1. If prompted, click **Reboot** for the license to take effect.
+
+   A reboot is required only in the following scenarios:
+
+   * You are currently using a **Standard license**.
+   * You are changing the **license type** or **licensed bandwidth**.
 1. Verify successful renewal:
    1. Connect to the NetScaler CLI.
    1. Run `show ns laslicense`:
@@ -108,16 +119,12 @@ To renew NetScaler licensing:
       {: pre}
 
    1. Confirm the following:
+
       * **Status:** `ACTIVE`
       * **Renewalnextdate:** Updated renewal date
       * **DaysToExpiration:** Updated remaining validity period
       * **Licensed capacity:** Expected capacity remains available.
    1. Record the new renewal date and retain the activation information for future reference.
 
-### Important notes
-{: #license-renewal-important-notes}
 
-* The offline activation request expires after 7 days.
-* The renewed activation file must correspond to the NetScaler instance that generated the request.
-* Complete the renewal before the current activation expires.
-* IBM's reported activation-validity discrepancy remains under review, so verify the actual next renewal date on the appliance.
+This concludes the annual license renewal. To verify license activation, go to **System > Licenses**.
