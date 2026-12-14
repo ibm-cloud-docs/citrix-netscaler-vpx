@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,15 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating a partition
+# Creating a partition in IBM Cloud HSM for Citrix NetScaler VPX
 {: #create-a-partition}
 
-A partition is a logical and independent space that is associated or attached to the client that is requesting or creating cryptographic objects in the HSM engine. Each partition has its own data and policies that are isolated from other partitions. To learn more about partitions, refer to the [Administration Guide (page 211)](https://public.dhe.ibm.com/cloud/bluemix/network/vpx/administration_guide.pdf){: external}.
+Learn how to create a partition in IBM Cloud HSM, a logical and independent space for cryptographic objects, for use with {{site.data.keyword.vpx_full}}.
 {: shortdesc}
+
+A partition is a logical and independent space that is associated or attached to the client that is requesting or creating cryptographic objects in the HSM engine.
+
+Each partition has its own data and policies that are isolated from other partitions. To learn more about partitions, refer to the [Administration Guide (page 211)](https://public.dhe.ibm.com/cloud/bluemix/network/vpx/administration_guide.pdf){: external}.
 
 To create a partition, follow these steps:
 

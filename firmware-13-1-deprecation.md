@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2026, 2026
-lastupdated: "2026-11-20"
+lastupdated: "2026-12-11"
 
 keywords: deprecation, firmware, 13.1, 14.1, end of maintenance, end of life, citrix adc
 
@@ -11,13 +11,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deprecation of Citrix ADC firmware 13.1
+# Deprecation of Citrix ADC firmware 13.1 on IBM Cloud
 {: #deprecation-adc-firmware}
 
-IBM Cloud is announcing the end of maintenance (EoM) and end of life (EoL) of Citrix ADC firmware 13.1.
+{{site.data.keyword.cloud_notm}} announces the end of maintenance and end of life for Citrix ADC firmware 13.1. Upgrade to firmware 14.1 by September 2027 to stay supported.
 {: shortdesc}
 
-As part of the Citrix product lifecycle roadmap, Citrix ADC firmware 13.1 reaches EoM on 15 September 2026 and EoL on 15 September 2027.
+As part of the Citrix product lifecycle roadmap, Citrix ADC firmware 13.1 reaches end of maintenance (EoM) on 15 September 2026 and end of life (EoL) on 15 September 2027.
 
 If you run Citrix ADC firmware 13.1, begin planning your migration to Citrix ADC firmware 14.1. Migrating keeps your deployment on supported software and gives you access to security updates and future product enhancements.
 

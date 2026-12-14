@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -13,11 +13,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Installing the IBM Hardware Security Module (HSM) client software
+# Installing IBM Cloud HSM client software on Citrix NetScaler VPX
 {: #install-the-ibm-hardware-security-module-hsm-client-software}
 
-In this step, you install {{site.data.keyword.vpx_full}} with the software and utilities that are required to interact with the Hardware Security Monitor (HSM).
+Learn how to install the IBM Cloud hardware security module (HSM) client software on {{site.data.keyword.vpx_full}} to enable secure interactions with the HSM.
 {: shortdesc}
+
+In this step, you install {{site.data.keyword.vpx_full}} with the software and utilities that are required to interact with the Hardware Security Monitor (HSM).
 
 Steps one and two in this procedure are optional and needed only if the safe net directory and the files or subfolders in it are missing in the `/var` path. These resources are necessary to install VPX with the client software and allow it to run the utilities associated with the HSM software.
 {: note}

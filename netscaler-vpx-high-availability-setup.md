@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: ha, high availability, setup, configure, configuration
 
@@ -11,13 +11,15 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Setting up Citrix NetScaler VPX for high availability
+# Setting up Citrix NetScaler VPX for high availability on IBM Cloud
 {: #setting-up-citrix-netscaler-vpx-for-high-availability-ha}
 {: help}
 {: support}
 
-Load balancers are used to balance traffic over multiple application servers to improve performance and stability in a scalable application. Yet, a single load balancer is a single point of failure. Avoid this liability by configuring a High Availability (HA) {{site.data.keyword.vpx_full}} pair. Configuring an HA pair requires two Netscaler VPX servers. The secondary server steps in to continue load balancing if the primary fails.
+Learn how to set up a high availability (HA) {{site.data.keyword.vpx_full}} pair on {{site.data.keyword.cloud_notm}} to improve performance and stability in scalable applications.
 {: shortdesc}
+
+Load balancers are used to balance traffic over multiple application servers to improve performance and stability in a scalable application. Yet, a single load balancer is a single point of failure. Avoid this liability by configuring a High Availability (HA) {{site.data.keyword.vpx_full}} pair. Configuring an HA pair requires two Netscaler VPX servers. The secondary server steps in to continue load balancing if the primary fails.
 
 The SNIP (SubNet IP) is the IP seen by the load balanced servers as the source IP of the requests (connections) made to the VIP (Virtual IP) of the Netscaler VPX. Normally, in an HA pair setup, the SNIP does not change, but it is possible for it to do so during a failover event. When the two NetScalers are in the same subnet, it is possible for the SNIP of the secondary Netscaler VPX to change to the SNIP originally used by the primary Netscaler VPX. This situation does not cause any confusion for the servers that handle the request.
 

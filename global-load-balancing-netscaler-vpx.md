@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: load balancing, global, mep, gslb
 
@@ -10,11 +10,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Global load balancing with Citrix NetScaler VPX
+# Global load balancing with Citrix NetScaler VPX on IBM Cloud
 {: #global-load-balancing-with-citrix-netscaler-vpx}
 
-Global server load balancing (GSLB) is a mechanism to distribute traffic across multiple servers, typically residing in different geographical locations. A global balancing server receives traffic requests from clients and redirects them to a certain geography by using the criteria selected by the administrator.
+Learn how to distribute traffic across multiple servers by using global server load balancing (GSLB) with {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
+
+Global server load balancing (GSLB) is a mechanism to distribute traffic across multiple servers, typically residing in different geographical locations. A global balancing server receives traffic requests from clients and redirects them to a certain geography by using the criteria selected by the administrator.
 
 To achieve this capability, you can use the following method:
 

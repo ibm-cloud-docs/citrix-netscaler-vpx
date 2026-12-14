@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring cache redirection for SSL traffic
+# Configuring cache redirection for SSL traffic on IBM Cloud
 {: #configure-cache-redirection-for-ssl-traffic-optional-}
 
-Instead of defining cache redirection for the virtual server with an HTTP or HTTPS protocol (discussed [previously](/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-configure-cache-redirection-for-http-traffic)), you can also define it to handle SSL traffic.
+Learn how to define cache redirection for virtual servers that handle SSL traffic on {{site.data.keyword.cloud_notm}}, as an alternative to the HTTP or HTTPS protocol.
 {: shortdesc}
+
+Instead of defining cache redirection for the virtual server with an HTTP or HTTPS protocol (discussed [previously](/docs/citrix-netscaler-vpx?topic=citrix-netscaler-vpx-configure-cache-redirection-for-http-traffic)), you can also define it to handle SSL traffic.
 
 To do so, follow these steps:
 

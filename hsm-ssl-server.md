@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Adding and configuring the SSL virtual server
+# Configuring an SSL virtual server for Citrix NetScaler VPX
 {: #add-and-configure-the-ssl-virtual-server}
 
-You can add and configure your SSL Virtual Server for use with the Hardware Security Monitor (HSM) of your {{site.data.keyword.vpx_full}}.
+Learn how to add and configure an SSL virtual server for use with the hardware security module (HSM) of your {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 To do so, follow these steps:

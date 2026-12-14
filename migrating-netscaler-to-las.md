@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-08-27"
+lastupdated: "2026-12-11"
 
 keywords: order, citrix, vpx, overview
 
@@ -11,11 +11,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Action required: Update your NetScaler license
+# Update your NetScaler license on IBM Cloud Classic by April 2026
 {: #transition-netscaler-to-las}
 
-Citrix is retiring file‑based licensing effective 15 April 2026, and replacing it with the cloud‑based License Activation Service (LAS). All NetScaler VPX instances running on IBM Cloud Classic infrastructure must transition to LAS to remain licensed, compliant, and supported.
+Citrix is retiring file-based licensing on 15 April 2026. Update your NetScaler VPX instances on {{site.data.keyword.cloud_notm}} Classic to License Activation Service (LAS).
 {: shortdesc}
+
+All NetScaler VPX instances running on IBM Cloud Classic infrastructure must transition to LAS to remain licensed, compliant, and supported.
 
 The following information provides guidance for provisioning new or reloaded NetScaler instances, renewing annual LAS licenses, and transitioning existing VPX appliances from file-based licensing to LAS. To enable LAS, IBM Support activates the required Citrix Cloud components on your behalf.
 

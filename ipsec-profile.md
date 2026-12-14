@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -13,10 +13,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating an IPsec profile for Citrix NetScaler VPX
+# Creating an IPsec profile for Citrix NetScaler VPX on IBM Cloud
 {: #creating-ipsec-profile}
 
-You can create an IPsec profile that includes security parameters for establishing connections with your {{site.data.keyword.vpx_full}}.
+Learn how to create an IPsec profile with security parameters for establishing connections with {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 To create a profile, follow these steps:

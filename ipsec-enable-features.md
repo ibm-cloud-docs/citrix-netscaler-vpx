@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -13,10 +13,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling features in Citrix NetScaler VPX
+# Enabling Citrix NetScaler VPX features for IPsec VPN
 {: #enable-required-features-in-vpx}
 
-You can enable the features in {{site.data.keyword.vpx_full}} to create the IPsec VPN.
+Enable {{site.data.keyword.vpx_full}} features for an IPsec VPN by configuring Layer 3 mode and Cloud Bridge.
 {: shortdesc}
 
 To do so, follow these steps:

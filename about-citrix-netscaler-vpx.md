@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# About Citrix NetScaler VPX
+# About Citrix NetScaler VPX load balancing on IBM Cloud
 {: #about-citrix-netscaler-vpx}
 
-The {{site.data.keyword.vpx_full}} is a dedicated virtual software appliance that provides load balancing on both the public and private IBM© Cloud network.
+Deploy {{site.data.keyword.vpx_full}} in {{site.data.keyword.cloud_notm}} to boost performance, optimize applications, and ensure high availability with advanced load balancing.
 {: shortdesc}
+
+The {{site.data.keyword.vpx_full}} is a dedicated virtual software appliance that provides load balancing on both the public and private IBM© Cloud network.
 
 Deploying a {{site.data.keyword.vpx_full}} in your IBM Cloud solution accelerates web application delivery, boosts performance, and helps ensure that your cloud applications and services stay optimized, available, and secure. If you have challenging workloads, such as gaming, big data and analytics, or private clouds, the {{site.data.keyword.vpx_full}} can help you deliver your solution when, where, and how your users need it most.
 

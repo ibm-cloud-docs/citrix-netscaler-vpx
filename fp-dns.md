@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring the DNS virtual server
+# Configuring a DNS virtual server on Citrix NetScaler VPX
 {: #configure-the-dns-virtual-server}
 
-To further define forward proxy traffic redirection by using the {{site.data.keyword.vpx_full}}, configure a DNS virtual server:
+Learn how to configure a DNS virtual server to define forward proxy traffic redirection by using {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
+
+To further define forward proxy traffic redirection by using the {{site.data.keyword.vpx_full}}, configure a DNS virtual server:
 
 1. Go to Traffic **Management > Load Balancing > Servers**.
 2. Click **Add** to add the two {{site.data.keyword.cloud}} DNS resolvers - `10.0.80.11` and `10.0.80.12`.

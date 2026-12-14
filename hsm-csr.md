@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Creating keys and generating a certificate signing request (CSR)
+# Creating key pairs and generating CSRs for Citrix NetScaler VPX
 {: #create-keys-and-generate-the-certificate-signing-request-csr-}
 
-You can create a key pair to generate a certificate signing request (CSR). In addition, you need the key pair to order or request a certificate to further configure the HSM for {{site.data.keyword.vpx_full}}.
+Learn how to create a key pair and generate a certificate signing request (CSR) to configure the HSM for {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
+
+In addition, you need the key pair to order or request a certificate to further configure the HSM for {{site.data.keyword.vpx_full}}.
 
 1. First, confirm the object list in VPX. Use the specified password for this partition during creation.
 

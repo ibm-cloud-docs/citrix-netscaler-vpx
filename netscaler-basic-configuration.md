@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Basic load balancing configuration
+# Configuring load balancing on IBM Cloud with Citrix NetScaler VPX
 {: #basic-load-balancing-configuration}
 
-Configure basic load balancing on {{site.data.keyword.cloud}} with {{site.data.keyword.vpx_full}} by defining servers, configuring services, and binding services to distribute incoming application traffic.
+Set up basic load balancing on {{site.data.keyword.cloud_notm}} with {{site.data.keyword.vpx_full}} by defining servers, configuring services, and binding services to distribute traffic.
 {: shortdesc}
 
 Consider a company that has a basic social community website where users can register for an account that requires no sensitive information. The user can then log in and post pictures of their pets. The company has three web/application servers, and one database server to back them up. The domain and DNS are hosted with IBM Cloud, and because they have a small environment, the NetScaler and web/app servers are all in the same VLAN. This arrangement simplifies things because no further configuration is needed for the NetScaler to set up a basic load balancing policy.

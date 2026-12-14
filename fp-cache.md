@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 keywords: cache, enable, redirect, capabilities
 
 subcollection: citrix-netscaler-vpx
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling cache redirection and load balancing capabilities
+# Enabling cache redirection for Citrix NetScaler VPX on IBM Cloud
 {: #enable-cache-redirection-and-load-balancing-capabilities}
 
-You can enable cache redirection and load balancing for the {{site.data.keyword.vpx_full}} appliance.
+Learn how to enable cache redirection and load balancing capabilities for the {{site.data.keyword.vpx_full}} appliance on {{site.data.keyword.cloud_notm}}.
 {: shortdesc}
 
 To do so, follow these steps:

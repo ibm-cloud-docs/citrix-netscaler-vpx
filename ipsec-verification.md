@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: ipsec, vpn, tunnel
 
@@ -13,10 +13,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Verifying the VPN tunnel connection
+# Verifying the VPN tunnel connection with Citrix NetScaler VPX
 {: #verifying-vpn-tunnel-connection}
 
-There are procedures and commands that help you verify the operational status of the VPN connection with your {{site.data.keyword.vpx_full}}.
+Learn how to verify the operational status of your VPN connection with {{site.data.keyword.vpx_full}} on {{site.data.keyword.cloud_notm}} by using procedures and commands.
 {: shortdesc}
 
 1.	Confirm the VPN status in VPX by going to **System > CloudBridge Connector > IP Tunnels**.

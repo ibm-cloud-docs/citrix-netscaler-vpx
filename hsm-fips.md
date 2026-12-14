@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -13,11 +13,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Enabling FIPS 140-2
+# Enabling FIPS 140-2 compliance on IBM Cloud
 {: #enable-fips-140-2-optional-}
 
-FIPS (Federal Information Processing Standards) is a set of standards for specifying security requirements for cryptographic hardware and software. It was created in 1994, and an update to this standard was released in 2001, known as FIPS 140-2.
+Learn how to enable FIPS 140-2 security standards on {{site.data.keyword.cloud_notm}} for cryptographic hardware and software compliance.
 {: shortdesc}
+
+FIPS (Federal Information Processing Standards) is a set of standards for specifying security requirements for cryptographic hardware and software. It was created in 1994, and an update to this standard was released in 2001, known as FIPS 140-2.
 
 The FIPS 140-2 security algorithms can be enabled if you need to ensure the Hardware Security Module (HSM) is compatible and compliant with agencies and governments who operate under FIPS. To do so:
 

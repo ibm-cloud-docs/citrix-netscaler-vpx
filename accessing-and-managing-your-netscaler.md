@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -10,11 +10,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Managing your Citrix NetScaler VPX
+# Managing Citrix NetScaler VPX on IBM Cloud
 {: #managing-your-citrix-netscaler-vpx}
 
-{{site.data.keyword.vpx_full}} devices are powerful tools with an array of features that help to enhance and refine your {{site.data.keyword.cloud}} solution in a multitude of ways. You can find the device's information in the {{site.data.keyword.cloud_notm}} catalog, as well as connect to the device and configure its features.
+Learn how to manage {{site.data.keyword.vpx_full}} devices on {{site.data.keyword.cloud_notm}}, including locating device details, connecting to the device, and configuring its features.
 {: shortdesc}
+
+{{site.data.keyword.vpx_full}} devices are powerful tools with an array of features that help to enhance and refine your {{site.data.keyword.cloud}} solution in a multitude of ways. You can find the device's information in the {{site.data.keyword.cloud_notm}} catalog, as well as connect to the device and configure its features.
 
 ## Locating NetScaler details in the IBM Cloud catalog
 {: #locating-netscaler-details-in-the-customer-portal}

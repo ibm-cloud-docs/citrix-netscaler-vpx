@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords: upgrade, callhome, ha, high availability, ha pair, cli
 
@@ -11,13 +11,15 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Upgrading your Citrix NetScaler VPX
+# Upgrading Citrix NetScaler VPX on IBM Cloud
 {: #upgrading-your-citrix-netscaler-vpx}
 {: help}
 {: support}
 
-You can upgrade your {{site.data.keyword.vpx_full}} to the most recent version by following the instructions here. This topic covers upgrading a standalone VPX and upgrading a High Availability (HA) pair, including the end-to-end UI and CLI procedures for downloading the firmware and upgrading the nodes.
+Learn how to upgrade {{site.data.keyword.vpx_full}} to the latest version on {{site.data.keyword.cloud_notm}}, including a standalone VPX and a high availability (HA) pair.
 {: shortdesc}
+
+This topic covers upgrading a standalone VPX and upgrading a High Availability (HA) pair, including the end-to-end UI and CLI procedures for downloading the firmware and upgrading the nodes.
 
 Before you upgrade, ensure that you meet the following prerequisites:
 

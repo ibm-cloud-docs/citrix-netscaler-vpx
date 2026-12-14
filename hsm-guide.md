@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,11 +12,13 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Deploying and configuring IBM Hardware Security Module (HSM) with Citrix NetScaler VPX
+# Deploying and configuring IBM Cloud HSM with Citrix NetScaler VPX
 {: #deploying-and-configuring-the-ibm-hardware-security-module-hsm-with-citrix-netscaler-vpx}
 
-This step-by-step procedure guides you through integrating the HSM with {{site.data.keyword.vpx_full}}. The two services can then communicate and generate the cryptographic material that is required to create a certificate.
+Learn how to integrate an IBM Cloud hardware security module (HSM) with {{site.data.keyword.vpx_full}} to generate the cryptographic material for a certificate.
 {: shortdesc}
+
+This step-by-step procedure guides you through integrating the HSM with {{site.data.keyword.vpx_full}}. The two services can then communicate and generate the cryptographic material that is required to create a certificate.
 
 ## About the deployment
 {: #about-hsm}

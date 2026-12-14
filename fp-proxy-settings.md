@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Updating proxy settings on the client internet browser
+# Updating client browser proxy settings for Citrix NetScaler VPX
 {: #update-the-proxy-settings-on-the-client-machine-s-internet-browser-optional-}
 
-As a final, optional step to configuring forward proxy traffic redirection with your {{site.data.keyword.vpx_full}}, you can update your proxy settings that use your internet browser.
+Learn how to update client browser proxy settings, an optional step in configuring forward proxy traffic redirection with {{site.data.keyword.vpx_full}}.
 {: shortdesc}
 
 To do so, follow these steps:

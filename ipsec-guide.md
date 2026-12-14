@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-04"
+lastupdated: "2026-12-11"
 
 keywords:
 
@@ -12,10 +12,10 @@ subcollection: citrix-netscaler-vpx
 
 {{site.data.keyword.attribute-definition-list}}
 
-# Configuring IPsec site-to-site VPN in Citrix NetScaler VPX with IBM Virtual Router Appliance
+# Configuring an IPsec site-to-site VPN for Citrix NetScaler VPX
 {: #configuring-ipsec-site-to-site-vpn-in-citrix-netscaler-vpx}
 
-This guide provides step-by-step instructions to configure an IPsec VPN site-to-site connection in the {{site.data.keyword.vpx_full}}. An IBM Virtual Router Appliance (VRA) is used as a VPN peer.
+Follow step-by-step instructions to configure an IPsec site-to-site VPN between {{site.data.keyword.vpx_full}} and an IBM Virtual Router Appliance (VRA) peer.
 {: shortdesc}
 
 ![IPsec VPN Connection](images/ipsec1.png){: caption="IPsec VPN connection" caption-side="bottom"}
