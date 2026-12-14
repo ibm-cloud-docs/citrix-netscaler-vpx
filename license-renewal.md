@@ -71,7 +71,7 @@ To renew NetScaler licensing:
 1. Initiate the renewal:
 
    1. Log in to the NetScaler VPX management GUI.
-   1. Navigate to **System > Licenses > **LAS Offline Activation**.
+   1. Navigate to **System > Licenses > LAS Offline Activation**.
    1. Revie the current license status and renewal date.
    1. Click **Renew now**.
 
