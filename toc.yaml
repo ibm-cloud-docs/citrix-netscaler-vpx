@@ -29,7 +29,9 @@ toc:
         navtitle: Default deployment
       - topic: netscaler-basic-configuration.md
         navtitle: Basic load balancing configuration
-      - include: ../loadbalancer-service/explore-load-balancers.md
+      - link:
+          label: Exploring IBM Cloud load balancers
+          href: /docs/loadbalancer-service?topic=loadbalancer-service-explore
       - link:
           label: Citrix VPX Product Lifecycle
           href: https://www.citrix.com/support/product-lifecycle/product-matrix
