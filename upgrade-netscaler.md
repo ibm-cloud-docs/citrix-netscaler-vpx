@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-16"
 
 keywords: upgrade, callhome, ha, high availability, ha pair, cli
 
@@ -42,9 +42,7 @@ Be connected to the VPN before you attempt this procedure.
 1. Log in to NetScaler Management IP.
 1. Click **System Upgrade**. The path is typically **Configuration > System upgrade**.
 1. Choose **Local** from the **Choose File** menu list.
-1. Download the correct upgrade file from the following location:
-   * For commercial users: [NetScaler Available Versions](http://downloads.service.softlayer.com/citrix/netscaler/){: external}
-   * For federal government users: [NetScaler Available Versions](http://downloads.service.usgov.softlayer.com/citrix/netscaler/){: external}
+1. Download the correct upgrade file from the [NetScaler downloads](https://www.citrix.com/downloads/citrix-adc/){: external} page.
 
    Connect to the {{site.data.keyword.cloud}} Infrastructure VPN or from an {{site.data.keyword.cloud_notm}} Infrastructure server with private network (10.0.0.0/8) connectivity to access this link.
    {: note}

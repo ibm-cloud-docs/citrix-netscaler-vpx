@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-12-11"
+lastupdated: "2026-12-16"
 
 keywords:
 
@@ -29,9 +29,7 @@ Find the credentials to access the NetScaler CLI listed in the Control Portal un
 All VPX commands and outputs in this document list either `netscalername#` (indicating a shell execution), or `>` (for the VPX CLI itself).
 {: note}
 
-1. (OPTIONAL) Obtain the `safenet_dirs.tar` file and transfer it to the VPX in the `/var` directory. Download the `safenet_dirs.tar` file in the following locations:
-   - [Commercial users](http://downloads.service.softlayer.com/citrix/netscaler/Safenet-HSM/){: external}
-   - [Federal government users](http://downloads.service.usgov.softlayer.com/citrix/netscaler/Safenet-HSM/){: external}
+1. (OPTIONAL) Obtain the `safenet_dirs.tar` file and transfer it to the VPX in the `/var` directory. Download the `safenet_dirs.tar` file from the [NetScaler downloads](https://www.citrix.com/downloads/citrix-adc/){: external} page.
 
    Ensure that you are logged in to your IBM Cloud account to access the links.
    {: note}
